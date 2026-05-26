@@ -1,0 +1,235 @@
+/* Contact.css */
+.contact-page-wrapper {
+    min-height: 100vh;
+    padding: 8rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-bg-alt);
+}
+
+.contact-card {
+    width: 100%;
+    max-width: 1024px;
+    background: white;
+    border-radius: 2.5rem;
+    box-shadow: var(--shadow-2xl, 0 25px 50px -12px rgba(0, 0, 0, 0.25));
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+@media (min-width: 1024px) {
+    .contact-card {
+        flex-direction: row;
+    }
+}
+
+/* Left Panel - Character */
+.character-panel {
+    background-color: var(--color-primary);
+    position: relative;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: white;
+}
+
+@media (min-width: 1024px) {
+    .character-panel {
+        width: 42%;
+    }
+}
+
+.bg-decor-1 {
+    position: absolute;
+    top: -20%;
+    left: -20%;
+    width: 150%;
+    height: 80%;
+    background-color: var(--color-primary-light);
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+.bg-decor-2 {
+    position: absolute;
+    bottom: -10%;
+    right: -10%;
+    width: 80%;
+    height: 80%;
+    background-color: var(--color-secondary);
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+.interactive-character-container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin-bottom: 2rem;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.interactive-character-container:hover {
+    transform: scale(1.05);
+}
+
+.character-text {
+    text-align: center;
+    z-index: 10;
+    position: relative;
+}
+
+.character-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.character-subtitle {
+    color: var(--color-accent);
+    /* Using project accent or fallback blue-100 */
+    opacity: 0.9;
+    margin-bottom: 1.5rem;
+}
+
+.security-note {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+/* Right Panel - Form */
+.form-panel {
+    padding: 2.5rem;
+    background: white;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media (min-width: 1024px) {
+    .form-panel {
+        padding: 3.5rem;
+    }
+}
+
+.form-header {
+    margin-bottom: 2rem;
+}
+
+.form-title {
+    color: var(--color-primary);
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.form-subtitle {
+    color: var(--color-text-muted);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+    margin-bottom: 0.5rem;
+}
+
+.label-hint {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: #9CA3AF;
+    margin-left: 0.25rem;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-alt);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    background-color: white;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(11, 28, 62, 0.1);
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-icon {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9CA3AF;
+    pointer-events: none;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius-lg);
+    font-weight: 700;
+    font-size: 1.125rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    box-shadow: var(--shadow-lg);
+}
+
+.btn-submit:hover {
+    background-color: var(--color-primary-light);
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
